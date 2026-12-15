@@ -6,6 +6,11 @@ This project demonstrates the use of SQL for performing comprehensive data analy
 
 The objective is to explore datasets, understand business patterns, identify trends, measure performance, and extract meaningful insights using SQL queries.
 
+## Data Sources & Project Dependency
+
+-This project uses the gold layer views created in my [Data Warehouse Project.()
+-The Gold Layer serves as the source for all analytical queries in this project.
+
 ## 🎯 Project Objectives
 
 - Explore and understand database structures and dimensions.
@@ -52,9 +57,9 @@ Topics covered:
 
 The project has two parts, and the scripts follow them:
 
-Exploratory data analysis, scripts 01 to 06: you get to know the data, from the tables and dates to the big numbers and the top performers.
+**Exploratory data analysis,** scripts 01 to 06: you get to know the data, from the tables and dates to the big numbers and the top performers.
 
-Advanced analytics, scripts 07 to 13: you go deeper with trends, running totals, performance, part-to-whole and segments. Two reports close the project, one for customers and one for products.
+**Advanced analytics,** scripts 07 to 13: you go deeper with trends, running totals, performance, part-to-whole and segments. Two reports close the project, one for customers and one for products.
 
 ## 📈 Key Learning Outcomes
 
