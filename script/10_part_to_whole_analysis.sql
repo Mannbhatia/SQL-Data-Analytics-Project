@@ -16,8 +16,8 @@ SQL Functions Used:
 ;with category_sales as 
 (
 	select 
-		category,
-		sum(sales_amount) as total_sales 
+		p.category,
+		sum(f.sales_amount) as total_sales 
 	from gold.fact_sales f 
 	left join gold.dim_products p 
 	on f.product_key = p.product_key
