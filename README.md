@@ -8,7 +8,8 @@ The objective is to explore datasets, understand business patterns, identify tre
 
 ## Data Sources & Project Dependency
 
--This project uses the gold layer views created in my [Data Warehouse Project.()
+-This project uses the gold layer views created in my [Data Warehouse Project.](https://github.com/Mannbhatia/SQL-DATA-WAREHOUSE-PROJECT.git)
+
 -The Gold Layer serves as the source for all analytical queries in this project.
 
 ## 🎯 Project Objectives
