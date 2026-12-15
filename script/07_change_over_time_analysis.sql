@@ -30,10 +30,10 @@ order by year(order_date),month(order_date);
 -- DATETRUNC()
 
 select 
-	datetrunc(month,order_date)       as order_date,
-	sum(sales_amount)                 as total_sales,
-	sum(quantity)                     as total_quantity,
-	count(distinct customer_key)      as total_customers
+	datetrunc(month,order_date)    as order_date,
+	sum(sales_amount)              as total_sales,
+	sum(quantity)                  as total_quantity,
+	count(distinct customer_key)   as total_customers
 from gold.fact_sales 
 where order_date is not null
 group by datetrunc(month,order_date)
@@ -44,10 +44,10 @@ order by datetrunc(month,order_date);
 -- (Apr, Aug, Dec...), not in time order
 
 select 
-format(order_date,'yyyy-MMM')         as order_date,
-sum(sales_amount)                     as total_sales,
-sum(quantity)                         as total_quantity,
-count(distinct customer_key)          as total_customers
+	format(order_date,'yyyy-MMM')   as order_date,
+	sum(sales_amount)               as total_sales,
+	sum(quantity)                   as total_quantity,
+	count(distinct customer_key)    as total_customers
 from gold.fact_sales 
 where order_date is not null
 group by format(order_date,'yyyy-MMM')
