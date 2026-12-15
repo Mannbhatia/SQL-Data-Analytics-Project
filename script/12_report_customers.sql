@@ -75,7 +75,7 @@ customer_aggregation as
   	age
 )
 /*---------------------------------------------------------------------------
-          Main Query
+    Final Query
 ---------------------------------------------------------------------------*/
 select 
   customer_key,
@@ -101,9 +101,14 @@ select
   total_quantity,
   total_products,
   lifespan,
+	
+	-- Compute average order value (AOV)
   total_sales / nullif(total_orders,0) as avg_order_value,
+	
+	  -- Compute average monthly spend
   case 
   	when lifespan = 0 then total_sales 
   	else total_sales / lifespan
   end as avg_monthly_spend
+	
 from customer_aggregation;
