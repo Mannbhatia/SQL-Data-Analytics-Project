@@ -32,10 +32,10 @@ go
 create view gold.report_customers as 
 
 with base_query as 
+(
 /*---------------------------------------------------------------------------
 1) Base Query: Retrieves core columns from tables
 ---------------------------------------------------------------------------*/
-(
 	select 
 		f.order_number,
 		f.product_key,
@@ -52,10 +52,10 @@ with base_query as
 	where f.order_date is not null 
 ),
 customer_aggregation as 
+(
 /*---------------------------------------------------------------------------
 2) Customer Aggregations: Summarizes key metrics at the customer level
 ---------------------------------------------------------------------------*/
-(
 	select 
 		customer_key,
 		customer_number,
