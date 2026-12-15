@@ -49,4 +49,4 @@ select
 		else 'no change'
 	end                                                                as previous_year_change
 from yearly_product_sales
-order by product_name,order_year
+order by product_name,order_year;
