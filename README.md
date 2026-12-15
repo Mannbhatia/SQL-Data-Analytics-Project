@@ -73,7 +73,7 @@ The project has two parts, and the scripts follow them:
 
 ## 👨‍💻 Author
 
-[**Mann Bhatia**](https://www.linkedin.com/in/mann-bhatia/)
+**Mann Bhatia** [LinkedIn](https://www.linkedin.com/in/mann-bhatia/)
 
 Aspiring Data Analyst | SQL | Excel | Power BI
 
