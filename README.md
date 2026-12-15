@@ -71,9 +71,15 @@ The project has two parts, and the scripts follow them:
 - Identifying top-performing and underperforming categories.
 - Converting raw data into meaningful business insights.
 
-## 👨‍💻 Author
+## 👋 About Me
 
-**Mann Bhatia** [LinkedIn](https://www.linkedin.com/in/mann-bhatia/)
+Hi, I'm Mann Bhatia, I'm a Computer Science graduate passionate about Data Analytics and SQL.
 
-Aspiring Data Analyst | SQL | Excel | Power BI
+I'm currently building my skills in SQL, Excel, and Power BI, with a strong interest in data cleaning, data transformation, and data visualization.
+
+I enjoy learning new technologies, solving problems, and working on practical projects to improve my analytical skills.
+
+I'm continuously learning and working towards becoming a skilled Data Analyst.
+
+[LinkedIn](https://www.linkedin.com/in/mann-bhatia/)
 
