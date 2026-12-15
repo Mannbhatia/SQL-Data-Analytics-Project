@@ -10,5 +10,19 @@ Table Used:
     - INFORMATION_SCHEMA.TABLES
     - INFORMATION_SCHEMA.COLUMNS
 ===============================================================================
-*
+*/
+
+--------------------------------------------------
+-- DATABASE EXPLORATION
+--------------------------------------------------
+
+-- Explore All objects in the Database
+
+select * from INFORMATION_SCHEMA.TABLES;
+
+-- Explore All columns in the Database
+
+select *
+from INFORMATION_SCHEMA.COLUMNS
+where TABLE_NAME = 'dim_customers';
 
